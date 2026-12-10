@@ -13,7 +13,7 @@ import { createServer } from "node:net";
 // Environment contract (all three vars are read from this process's env,
 // which is also the build's env):
 //   NEXT_PUBLIC_SITE_URL — optional. Defaults to the production fallback
-//     https://hamzabhulla.vercel.app, matching the app's own fallback in
+//     https://hamzabhulla.cv, matching the app's own fallback in
 //     lib/site-url.ts. Any absolute URL works; the test asserts canonicals,
 //     sitemap, robots and llms.txt against it.
 //   NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION — optional. When set, the test
@@ -22,12 +22,12 @@ import { createServer } from "node:net";
 //   NEXT_PUBLIC_CONTACT_EMAIL — optional. Same pattern: asserted only
 //     when set.
 const configuredSiteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://hamzabhulla.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://hamzabhulla.cv";
 const expectedVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 const expectedContact = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim();
 
 if (!process.env.NEXT_PUBLIC_SITE_URL?.trim()) {
-  console.log("NEXT_PUBLIC_SITE_URL is not set; smoke tests use the production fallback https://hamzabhulla.vercel.app.");
+  console.log("NEXT_PUBLIC_SITE_URL is not set; smoke tests use the production fallback https://hamzabhulla.cv.");
 }
 
 let expectedSiteUrl;

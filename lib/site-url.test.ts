@@ -4,15 +4,15 @@ import { normalizeSiteUrl } from "./site-url";
 
 describe("normalizeSiteUrl", () => {
   it("adds https:// to a bare host", () => {
-    expect(normalizeSiteUrl("hamzabhulla.vercel.app")).toBe(
-      "https://hamzabhulla.vercel.app",
+    expect(normalizeSiteUrl("hamzabhulla.cv")).toBe(
+      "https://hamzabhulla.cv",
     );
   });
 
   it("keeps a full https URL and strips path, query and trailing slash", () => {
     expect(
-      normalizeSiteUrl("https://hamzabhulla.vercel.app/some/page?x=1"),
-    ).toBe("https://hamzabhulla.vercel.app");
+      normalizeSiteUrl("https://hamzabhulla.cv/some/page?x=1"),
+    ).toBe("https://hamzabhulla.cv");
   });
 
   it("keeps http (local dev) and trims surrounding whitespace", () => {
@@ -66,6 +66,6 @@ describe("siteUrl fallback chain", () => {
   it("falls back to the hardcoded production URL when nothing is set", async () => {
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "");
     vi.stubEnv("VERCEL_PROJECT_PRODUCTION_URL", "");
-    expect(await loadSiteUrl()).toBe("https://hamzabhulla.vercel.app");
+    expect(await loadSiteUrl()).toBe("https://hamzabhulla.cv");
   });
 });

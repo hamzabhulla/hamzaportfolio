@@ -34,4 +34,4 @@ export function normalizeSiteUrl(value?: string): string | undefined {
 export const siteUrl =
   normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL) ??
   normalizeSiteUrl(process.env.VERCEL_PROJECT_PRODUCTION_URL) ??
-  "https://hamzabhulla.vercel.app";
+  "https://hamzabhulla.cv";

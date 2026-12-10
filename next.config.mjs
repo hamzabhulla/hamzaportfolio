@@ -1,6 +1,26 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    // Canonical host is the bare domain https://hamzabhulla.cv.
+    // Both the old Vercel production host and the www host redirect
+    // here permanently (308), preserving path and query. The bare host
+    // itself is never redirected, so this cannot loop.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "^hamzabhulla\\.vercel\\.app$" }],
+        destination: "https://hamzabhulla.cv/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "^www\\.hamzabhulla\\.cv$" }],
+        destination: "https://hamzabhulla.cv/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     // No Content-Security-Policy here: the CSP is set per request by
     // proxy.ts with a fresh nonce (script-src has no 'unsafe-inline',
