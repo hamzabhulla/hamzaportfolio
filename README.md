@@ -1,6 +1,6 @@
 # Hamza Bhulla, Full-Stack Web Developer
 
-**Portfolio:** [hamzabhulla.vercel.app](https://hamzabhulla.vercel.app), based in Lahore, Pakistan, working remotely worldwide
+**Portfolio:** [hamzabhulla.cv](https://hamzabhulla.cv), based in Lahore, Pakistan, working remotely worldwide
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev/)
@@ -24,8 +24,8 @@ More work: [github.com/hamzabhulla](https://github.com/hamzabhulla)
 
 ## Service areas
 
-- [Freelance web developer in Lahore](https://hamzabhulla.vercel.app/web-developer-lahore)
-- [Web developer in Muridke](https://hamzabhulla.vercel.app/web-developer-muridke)
+- [Freelance web developer in Lahore](https://hamzabhulla.cv/web-developer-lahore)
+- [Web developer in Muridke](https://hamzabhulla.cv/web-developer-muridke)
 
 ## What I do
 
@@ -76,7 +76,7 @@ Open [http://localhost:3000](http://localhost:3000).
 Environment variables (see `.env.example` for the full list):
 
 ```dotenv
-NEXT_PUBLIC_SITE_URL=https://hamzabhulla.vercel.app
+NEXT_PUBLIC_SITE_URL=https://hamzabhulla.cv
 NEXT_PUBLIC_CONTACT_EMAIL=heyhamza.dev@gmail.com
 NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=
 ```

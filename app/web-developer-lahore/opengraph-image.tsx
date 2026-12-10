@@ -76,7 +76,7 @@ export default function LahoreOpenGraphImage() {
           }}
         >
           <div>Freelance web developer in Lahore</div>
-          <div>hamzabhulla.vercel.app</div>
+          <div>hamzabhulla.cv</div>
         </div>
       </div>
     ),

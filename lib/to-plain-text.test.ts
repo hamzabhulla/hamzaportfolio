@@ -19,7 +19,7 @@ describe("toPlainText", () => {
   it("strips link markup, keeping only the link text", () => {
     const node = createElement(
       "a",
-      { href: "https://hamzabhulla.vercel.app" },
+      { href: "https://hamzabhulla.cv" },
       "my portfolio",
     );
     expect(toPlainText(node)).toBe("my portfolio");
