@@ -15,7 +15,7 @@ I build production web apps end to end: real-time messaging, commerce, and busin
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
-| **VibeTalk** | Real-time messaging app: rooms, direct messages, presence, voice notes, WebRTC voice/video calls, web push, and group end-to-end encryption. | React, TypeScript, Supabase, WebRTC | [Live](https://vibetalk.hamzabhulla.workers.dev) / [Source](https://github.com/hamzabhulla/VibeTalk) |
+| **VibeTalk** | Real-time messaging app: rooms, direct messages, presence, voice notes, WebRTC voice/video calls, web push, and group end-to-end encryption. | React, TypeScript, Supabase, WebRTC | [Live](https://vibetalk.cv) / [Source](https://github.com/hamzabhulla/VibeTalk) |
 | **Ember & Co.** | Restaurant storefront with ordering, reservations, Stripe payments, order tracking, and staff operations. | React, TypeScript, Express, Supabase, Stripe | [Live](https://embercoui.vercel.app) / [Source](https://github.com/hamzabhulla/embercoui) |
 | **WebNotepad** | Offline-first writing app: rich text, checklists, drawing, import/export, installable PWA, optional sync. | JavaScript, PWA, Service Workers, Upstash Redis | [Live](https://easynotepad.vercel.app) / [Source](https://github.com/hamzabhulla/web-notepad) |
 | **WhatsApp Concierge** | Booking-bot operations dashboard for a real client: leads, conversations, properties, training, and pairing. The client did not continue hosting, so the deployment is no longer live. | React, JavaScript, Supabase, Row Level Security | [Source](https://github.com/hamzabhulla/WhatsApp-Concierge-ResideElite) |

@@ -9,7 +9,7 @@ export const projects = [
     image: "/vibetalk-preview.png",
     imageWidth: 1881,
     imageHeight: 894,
-    liveUrl: "https://vibetalk.hamzabhulla.workers.dev",
+    liveUrl: "https://vibetalk.cv",
     githubUrl: "https://github.com/hamzabhulla/VibeTalk",
   },
   {
